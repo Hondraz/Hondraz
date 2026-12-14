@@ -46,6 +46,7 @@ could help others, I release it as open source.
 | Project | What it is |
 | --- | --- |
 | [VERSE-TRADE](https://github.com/Hondraz/VERSE-TRADE) | Self-hosted Star Citizen trading command center — cargo routes from UEX data, missions, capital, warehouses and Market Watch. Docker + Unraid template, CZ/EN interface, MIT license. |
+| [OpenAdvent](https://github.com/Hondraz/OpenAdvent) | Self-hosted advent calendar — one surprise door per day with letters, clues, vouchers and riddles. Docker + Unraid template, CZ/EN interface, MIT license. |
 | More projects | More public projects will land here over time — tools, automation and experiments. |
 
 Alongside public projects I also run private services for myself and people
@@ -73,6 +74,7 @@ a může pomoct i ostatním, dávám ven jako open source.
 | Projekt | Co to je |
 | --- | --- |
 | [VERSE-TRADE](https://github.com/Hondraz/VERSE-TRADE) | Vlastní obchodní centrum pro Star Citizen — trasy z UEX dat, mise, kapitál, sklady a Market Watch. Docker + Unraid šablona, rozhraní CZ/EN, MIT licence. |
+| [OpenAdvent](https://github.com/Hondraz/OpenAdvent) | Vlastní adventní kalendář — každý den jedno překvapení s dopisy, schovkami, poukazy a hádankami. Docker + Unraid šablona, rozhraní CZ/EN, MIT licence. |
 | Další projekty | Postupně sem budu přidávat další veřejné projekty — nástroje, automatizace a experimenty. |
 
 Vedle veřejných projektů provozuju i soukromé služby pro sebe a blízké lidi.
