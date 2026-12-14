@@ -1,7 +1,7 @@
-<h1 align="center">Ahoj, jsem Honzik 👋</h1>
+<h1 align="center">Ahoj, jsem Hondraz 👋</h1>
 
 <p align="center">
-  <strong>Jan Matthew Pařenica</strong> · 🇨🇿 Česko / Czech Republic
+  🇨🇿 Česko / Czech Republic
 </p>
 
 <p align="center">
