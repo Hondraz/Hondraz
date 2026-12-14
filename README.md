@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  🌐 <a href="https://hondrazlab.fun">hondrazlab.fun</a>
+  🌐 <a href="https://hondrazlab.fun">hondrazlab.fun</a> · <a href="https://discord.gg/Asq8dr9Zqz">Discord</a>
 </p>
 
 <p align="center">
