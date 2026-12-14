@@ -1,0 +1,80 @@
+<h1 align="center">Ahoj, jsem Honzik 👋</h1>
+
+<p align="center">
+  <strong>Jan Matthew Pařenica</strong> · 🇨🇿 Česko / Czech Republic
+</p>
+
+<p align="center">
+  Stavím vlastní nástroje a služby — od webových aplikací přes automatizace
+  až po self-hosting na Unraidu.<br>
+  <em>I build my own tools and services — from web apps and automation
+  to self-hosting on Unraid.</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB.svg?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Docker-2496ED.svg?logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Unraid-F15A2C.svg?logo=unraid&logoColor=white" alt="Unraid">
+  <img src="https://img.shields.io/badge/Linux-FCC624.svg?logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Self--hosting-0E7C86.svg" alt="Self-hosting">
+</p>
+
+---
+
+## 🇨🇿 Česky
+
+Rád si stavím věci po svém. Provozuju vlastní server s Unraidem a Docker
+kontejnery, píšu webové aplikace a nástroje, které řeší konkrétní problémy —
+ať už jde o automatizaci, přehledy dat, nebo pomůcky ke hrám. Co funguje
+a může pomoct i ostatním, dávám ven jako open source.
+
+### Čemu se věnuju
+
+- 🖥️ **Self-hosting** — Unraid, Docker, reverzní proxy, vlastní domény a služby
+- 🌐 **Webové aplikace** — Python backend, JavaScript frontend, PWA
+- 🤖 **Automatizace** — skripty, monitoring, notifikace, propojení služeb přes API
+- 🎮 **Herní nástroje** — pomůcky a přehledy pro hry, které hraju
+- 🛠️ **Nástroje pro každodenní použití** — malé aplikace šité na míru konkrétní potřebě
+
+### Projekty
+
+| Projekt | Co to je |
+| --- | --- |
+| [VERSE-TRADE](https://github.com/Hondraz/VERSE-TRADE) | Vlastní obchodní centrum pro Star Citizen — trasy z UEX dat, mise, kapitál, sklady a Market Watch. Docker + Unraid šablona, rozhraní CZ/EN, MIT licence. |
+| Další projekty | Postupně sem budu přidávat další veřejné projekty — nástroje, automatizace a experimenty. |
+
+Vedle veřejných projektů provozuju i soukromé služby pro sebe a blízké lidi.
+
+---
+
+## 🇬🇧 English
+
+I like building things my own way. I run my own Unraid server with Docker
+containers and write web apps and tools that solve concrete problems —
+automation, data dashboards, or game companions. When something works and
+could help others, I release it as open source.
+
+### What I work on
+
+- 🖥️ **Self-hosting** — Unraid, Docker, reverse proxies, my own domains and services
+- 🌐 **Web applications** — Python backends, JavaScript frontends, PWAs
+- 🤖 **Automation** — scripts, monitoring, notifications, API integrations
+- 🎮 **Game tools** — companions and dashboards for the games I play
+- 🛠️ **Everyday tools** — small apps built for a specific need
+
+### Projects
+
+| Project | What it is |
+| --- | --- |
+| [VERSE-TRADE](https://github.com/Hondraz/VERSE-TRADE) | Self-hosted Star Citizen trading command center — cargo routes from UEX data, missions, capital, warehouses and Market Watch. Docker + Unraid template, CZ/EN interface, MIT license. |
+| More projects | More public projects will land here over time — tools, automation and experiments. |
+
+Alongside public projects I also run private services for myself and people
+close to me.
+
+---
+
+<p align="center">
+  <em>Stavím, provozuju, učím se. / Building, hosting, learning.</em>
+</p>
