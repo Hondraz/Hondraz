@@ -1,14 +1,14 @@
-<h1 align="center">Ahoj, jsem Hondraz 👋</h1>
+<h1 align="center">Hi, I am Hondraz 👋</h1>
 
 <p align="center">
-  🇨🇿 Česko / Czech Republic
+  🇨🇿 Czech Republic / Česko
 </p>
 
 <p align="center">
-  Stavím vlastní nástroje a služby — od webových aplikací přes automatizace
-  až po self-hosting na Unraidu.<br>
-  <em>I build my own tools and services — from web apps and automation
-  to self-hosting on Unraid.</em>
+  I build my own tools and services — from web apps and automation
+  to self-hosting on Unraid.<br>
+  <em>Stavím vlastní nástroje a služby — od webových aplikací přes automatizace
+  až po self-hosting na Unraidu.</em>
 </p>
 
 <p align="center">
@@ -19,32 +19,6 @@
   <img src="https://img.shields.io/badge/Linux-FCC624.svg?logo=linux&logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/Self--hosting-0E7C86.svg" alt="Self-hosting">
 </p>
-
----
-
-## 🇨🇿 Česky
-
-Rád si stavím věci po svém. Provozuju vlastní server s Unraidem a Docker
-kontejnery, píšu webové aplikace a nástroje, které řeší konkrétní problémy —
-ať už jde o automatizaci, přehledy dat, nebo pomůcky ke hrám. Co funguje
-a může pomoct i ostatním, dávám ven jako open source.
-
-### Čemu se věnuju
-
-- 🖥️ **Self-hosting** — Unraid, Docker, reverzní proxy, vlastní domény a služby
-- 🌐 **Webové aplikace** — Python backend, JavaScript frontend, PWA
-- 🤖 **Automatizace** — skripty, monitoring, notifikace, propojení služeb přes API
-- 🎮 **Herní nástroje** — pomůcky a přehledy pro hry, které hraju
-- 🛠️ **Nástroje pro každodenní použití** — malé aplikace šité na míru konkrétní potřebě
-
-### Projekty
-
-| Projekt | Co to je |
-| --- | --- |
-| [VERSE-TRADE](https://github.com/Hondraz/VERSE-TRADE) | Vlastní obchodní centrum pro Star Citizen — trasy z UEX dat, mise, kapitál, sklady a Market Watch. Docker + Unraid šablona, rozhraní CZ/EN, MIT licence. |
-| Další projekty | Postupně sem budu přidávat další veřejné projekty — nástroje, automatizace a experimenty. |
-
-Vedle veřejných projektů provozuju i soukromé služby pro sebe a blízké lidi.
 
 ---
 
@@ -75,6 +49,34 @@ close to me.
 
 ---
 
+## 🇨🇿 Česky
+
+Rád si stavím věci po svém. Provozuju vlastní server s Unraidem a Docker
+kontejnery, píšu webové aplikace a nástroje, které řeší konkrétní problémy —
+ať už jde o automatizaci, přehledy dat, nebo pomůcky ke hrám. Co funguje
+a může pomoct i ostatním, dávám ven jako open source.
+
+### Čemu se věnuju
+
+- 🖥️ **Self-hosting** — Unraid, Docker, reverzní proxy, vlastní domény a služby
+- 🌐 **Webové aplikace** — Python backend, JavaScript frontend, PWA
+- 🤖 **Automatizace** — skripty, monitoring, notifikace, propojení služeb přes API
+- 🎮 **Herní nástroje** — pomůcky a přehledy pro hry, které hraju
+- 🛠️ **Nástroje pro každodenní použití** — malé aplikace šité na míru konkrétní potřebě
+
+### Projekty
+
+| Projekt | Co to je |
+| --- | --- |
+| [VERSE-TRADE](https://github.com/Hondraz/VERSE-TRADE) | Vlastní obchodní centrum pro Star Citizen — trasy z UEX dat, mise, kapitál, sklady a Market Watch. Docker + Unraid šablona, rozhraní CZ/EN, MIT licence. |
+| Další projekty | Postupně sem budu přidávat další veřejné projekty — nástroje, automatizace a experimenty. |
+
+Vedle veřejných projektů provozuju i soukromé služby pro sebe a blízké lidi.
+
+---
+
+---
+
 <p align="center">
-  <em>Stavím, provozuju, učím se. / Building, hosting, learning.</em>
+  <em>Building, hosting, learning. / Stavím, provozuju, učím se.</em>
 </p>
