@@ -49,7 +49,7 @@ could help others, I release it as open source.
 | [VERSE-Connect](https://github.com/Hondraz/VERSE-Connect) | Windows companion for VERSE-TRADE — reads the Star Citizen Game.log, detects your ship, location and commodity trades, and advances your mission automatically. EN/CZ interface, MIT license. |
 | [OpenAdvent](https://github.com/Hondraz/OpenAdvent) | Self-hosted advent calendar — one surprise door per day with letters, clues, vouchers and riddles. Docker + Unraid template, CZ/EN interface, MIT license. |
 | [unraid-templates](https://github.com/Hondraz/unraid-templates) | Unraid Community Applications templates for my Docker apps — VERSE-TRADE and OpenAdvent. MIT license. |
-| [Dispecinksim](https://github.com/Hondraz/Dispecinksim) | Emergency dispatch simulation game for the Moravian-Silesian Region — 3D map, text calls and radio, ZZS/HZS/PČR units and shift scoring. [Play the demo](https://dispecink.hondrazlab.fun), MIT license. |
+| [Dispečink PČR MSK](https://github.com/Hondraz/Dispecinksim) | Full police dispatch game for the Moravian-Silesian Region — OOP patrols, traffic, public-order, one SWAT team, dog handlers, detectives, checks, searches, multiplayer districts, 3D map. [Play](https://dispecink.hondrazlab.fun), MIT license, self-hostable. |
 | More projects | More public projects will land here over time — tools, automation and experiments. |
 
 Alongside public projects I also run private services for myself and people
@@ -80,7 +80,7 @@ a může pomoct i ostatním, dávám ven jako open source.
 | [VERSE-Connect](https://github.com/Hondraz/VERSE-Connect) | Windows klient pro VERSE-TRADE — čte Game.log ze Star Citizen, pozná loď, lokalitu a obchody s komoditami a sám posunuje misi. Rozhraní CZ/EN, licence MIT. |
 | [OpenAdvent](https://github.com/Hondraz/OpenAdvent) | Vlastní adventní kalendář — každý den jedno překvapení s dopisy, schovkami, poukazy a hádankami. Docker + Unraid šablona, rozhraní CZ/EN, MIT licence. |
 | [unraid-templates](https://github.com/Hondraz/unraid-templates) | Šablony pro Unraid Community Applications pro moje Docker aplikace — VERSE-TRADE a OpenAdvent. Licence MIT. |
-| [Dispecinksim](https://github.com/Hondraz/Dispecinksim) | Simulační hra dispečinku IZS pro Moravskoslezský kraj — 3D mapa, textové hovory a rádio, jednotky ZZS/HZS/PČR a skóre směny. [Hrát demo](https://dispecink.hondrazlab.fun), MIT licence. |
+| [Dispečink PČR MSK](https://github.com/Hondraz/Dispecinksim) | Plná hra dispečinku Policie ČR pro Moravskoslezský kraj — hlídky OOP, dopravka, pořádková, jedna zásahovka, psovodi, kriminalisté, lustrace, pátrání, multiplayer podle okresů, 3D mapa. [Hrát](https://dispecink.hondrazlab.fun), MIT licence, vlastní nasazení. |
 | Další projekty | Postupně sem budu přidávat další veřejné projekty — nástroje, automatizace a experimenty. |
 
 Vedle veřejných projektů provozuju i soukromé služby pro sebe a blízké lidi.
